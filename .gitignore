@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# PyCharm
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# ML Models
+*.pkl
+*.h5
+*.model
+*.weights
+
+# Environment variables
+.env
+credential.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+project2_voice_prescription/venv/
